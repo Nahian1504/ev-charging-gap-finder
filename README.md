@@ -1,7 +1,4 @@
 # EV Charging Demand and Grid Bottleneck Finder
-
-# EV Charging Demand and Grid Bottleneck Finder
-
 <!-- badge:start -->
 [![CI](https://github.com/Nahian1504/ev-charging-gap-finder/actions/workflows/ci.yml/badge.svg)](https://github.com/Nahian1504/ev-charging-gap-finder/actions/workflows/ci.yml)
 <!-- badge:end -->
