@@ -9,6 +9,7 @@
 ![Tableau](https://img.shields.io/badge/Tableau-Public%20dashboard-E97627)
 
 **Where should the next public EV charging stations in Washington State go?**
+
 This project matches **304,884 registered electric vehicles** with **9,218 public charging ports** to find the ZIP codes where EVs most outnumber chargers. It then estimates what a new station there could earn and how much extra load it would put on the local utility.
 
 ## Dashboard
