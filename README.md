@@ -12,7 +12,6 @@
 ![Tableau](https://img.shields.io/badge/Tableau-Public%20dashboard-E97627)
 
 **Where should the next public EV charging stations in Washington State go?**
-
 This project matches **304,884 registered electric vehicles** with **9,218 public charging ports** to find the ZIP codes where EVs most outnumber chargers. It then estimates what a new station there could earn and how much extra load it would put on the local utility.
 
 ## Dashboard
@@ -75,7 +74,7 @@ flowchart LR
 | 3 | Excel | Models daily revenue, utilization and payback for the top 10 ZIPs, with Low, Base and High scenarios |
 | 4 | Tableau Public | Maps the charger deserts, with a county filter and KPI cards |
 
-**Data cleaning in numbers**
+**Data cleaning**
 
 | | Raw | After cleaning |
 |---|---:|---:|
@@ -95,27 +94,26 @@ flowchart LR
 
 `outputs/charging_revenue_model.xlsx` has live formulas, so every number updates when an input changes.
 
-- **Top 10 Model:** public charging demand, potential revenue, utilization and payback per ZIP
-- **Assumptions:** every input with its source, and a Low / Base / High switch
-- **All ZIPs:** the full ranked list, with filters
+- **Top 10 Model:** Public charging demand, potential revenue, utilization and payback per ZIP
+- **Assumptions:** Every input with its source, and a Low / Base / High switch
+- **All ZIPs:** The full ranked list, with filters
 
-Base inputs from published sources: a DC fast price of $0.54/kWh and 15.9% average utilization (Paren, Q3 2026), and an electricity cost of 11.83¢/kWh (EIA, Washington commercial, January to September 2026). The other inputs are planning assumptions and are labeled that way.
+Base inputs from published sources: A DC fast price of $0.54/kWh and 15.9% average utilization (Paren, Q3 2026), and an electricity cost of 11.83¢/kWh (EIA, Washington commercial, January to September 2026). The other inputs are planning assumptions and are labeled that way.
 
-## Run it yourself
+## How to reproduce
 
 ```bash
+git clone https://github.com/Nahian1504/ev-charging-gap-finder.git
 python -m venv .venv
 source .venv/bin/activate        # Windows: .venv\Scripts\activate
 pip install -r requirements-dev.txt
 
-python run_pipeline.py           # downloads the real data and builds every output
-python run_pipeline.py --sample  # quick run on a small made-up dataset, no internet needed
-pytest                           # runs the tests
+python run_pipeline.py           # Downloads the real data and builds every output
+python run_pipeline.py --sample  # Quick run on a small made-up dataset, no internet needed
+pytest                           # Runs the tests
 ```
 
-Optional: get a free API key at [developer.nlr.gov/signup](https://developer.nlr.gov/signup/) and save it in a `.env` file as `AFDC_API_KEY=your-key`. The file is in `.gitignore`. Without a key, the shared `DEMO_KEY` is used.
-
-GitHub Actions runs the code style check, the tests and the full sample pipeline on every push.
+Optional: Get a free API key at [developer.nlr.gov/signup](https://developer.nlr.gov/signup/) and save it in a `.env` file as `AFDC_API_KEY=your-key`. The file is in `.gitignore`. Without a key, the shared `DEMO_KEY` is used (My Dashboard and results are based on my API key).
 
 ## Project structure
 
@@ -136,13 +134,6 @@ run_pipeline.py    Runs everything
 - No charger usage data is public, so revenue and utilization are modeled from the inputs on the Excel `Assumptions` sheet.
 - The grid view estimates added demand. It does not measure spare capacity on local circuits, which only the utility can confirm.
 - Where several utilities serve an area, vehicles are assigned to the first local utility listed.
-
-## Next steps
-
-- Add apartment share from Census data, to separate drivers who can charge at home from those who can't
-- Add highway traffic counts to capture through-travel demand
-- Repeat the analysis for another state with ZIP-level registration data
-- Compare with utility hosting-capacity maps where they are published
 
 ## Data sources
 
