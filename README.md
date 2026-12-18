@@ -1,13 +1,4 @@
 # EV Charging Demand and Grid Bottleneck Finder
-<!-- badge:start -->
-[![CI](https://github.com/Nahian1504/ev-charging-gap-finder/actions/workflows/ci.yml/badge.svg)](https://github.com/Nahian1504/ev-charging-gap-finder/actions/workflows/ci.yml)
-<!-- badge:end -->
-![Python](https://img.shields.io/badge/Python-3.12%2B-3776AB?logo=python&logoColor=white)
-![pandas](https://img.shields.io/badge/pandas-data%20cleaning-150458?logo=pandas&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-SQLite%20%7C%20PostgreSQL-336791)
-![Excel](https://img.shields.io/badge/Excel-revenue%20model-217346)
-![Tableau](https://img.shields.io/badge/Tableau-Public%20dashboard-E97627)
-
 **Where should the next public EV charging stations in Washington State go?**
 
 This project matches **304,884 registered electric vehicles** with **9,218 public charging ports** to find the ZIP codes where EVs most outnumber chargers. It then estimates what a new station there could earn and how much extra load it would put on the local utility.
