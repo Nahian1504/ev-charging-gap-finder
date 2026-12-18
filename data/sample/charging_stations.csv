@@ -1,0 +1,63 @@
+Fuel Type Code,Station Name,City,State,ZIP,Access Code,Status Code,EV Level1 EVSE Num,EV Level2 EVSE Num,EV DC Fast Count,EV Network,Latitude,Longitude,ID
+ELEC,Sample Station 98052-1,Redmond,WA,98052,public,E,,6,4.0,ChargePoint Network,47.67909,-122.12325,1
+ELEC,Sample Station 98052-2,Redmond,WA,98052,public,E,,6,4.0,Tesla,47.67505,-122.12836,2
+ELEC,Sample Station 98052-3,Redmond,WA,98052,public,E,,2,,Tesla,47.67448,-122.12863,3
+ELEC,Sample Station 98052-4,Redmond,WA,98052,public,E,,2,,ChargePoint Network,47.67399,-122.12959,4
+ELEC,Sample Station 98052-5,Redmond,WA,98052,public,E,,2,,ChargePoint Network,47.67947,-122.12771,5
+ELEC,Sample Station 98052-6,Redmond,WA,98052,public,E,,2,8.0,Non-Networked,47.67512,-122.12262,6
+ELEC,Sample Station 98033-1,Kirkland,WA,98033,public,E,,4,4.0,Tesla,47.67861,-122.19512,7
+ELEC,Sample Station 98004-1,Bellevue,WA,98004,public,E,,2,,Tesla,47.62891,-122.20465,8
+ELEC,Sample Station 98004-2,Bellevue,WA,98004,public,E,,4,4.0,Tesla,47.6124,-122.21005,9
+ELEC,Sample Station 98004-3,Bellevue,WA,98004,public,E,,6,,ChargePoint Network,47.6176,-122.20593,10
+ELEC,Sample Station 98004-4,Bellevue,WA,98004,public,E,,4,,Tesla,47.62724,-122.21915,11
+ELEC,Sample Station 98004-5,Bellevue,WA,98004,public,E,,2,8.0,ChargePoint Network,47.62724,-122.20848,12
+ELEC,Sample Station 98004-6,Bellevue,WA,98004,public,E,,6,8.0,Tesla,47.6123,-122.21958,13
+ELEC,Sample Station 98004-7,Bellevue,WA,98004,public,E,,4,,Non-Networked,47.6192,-122.20621,14
+ELEC,Sample Station 98004-8,Bellevue,WA,98004,public,E,,4,,Tesla,47.62689,-122.21513,15
+ELEC,Sample Station 98004-9,Bellevue,WA,98004,public,E,,6,,Tesla,47.62741,-122.20508,16
+ELEC,Sample Station 98004-10,Bellevue,WA,98004,public,E,,2,4.0,ChargePoint Network,47.61153,-122.20734,17
+ELEC,Sample Station 98004-11,Bellevue,WA,98004,public,E,,2,4.0,Tesla,47.62455,-122.20362,18
+ELEC,Sample Station 98004-12,Bellevue,WA,98004,public,E,,2,,ChargePoint Network,47.61293,-122.21605,19
+ELEC,Sample Station 98006-1,Bellevue,WA,98006,public,E,,2,8.0,ChargePoint Network,47.56621,-122.14065,20
+ELEC,Sample Station 98103-1,Seattle,WA,98103,public,E,,4,4.0,Tesla,47.66933,-122.33703,21
+ELEC,Sample Station 98103-2,Seattle,WA,98103,public,E,,4,4.0,Tesla,47.67026,-122.34005,22
+ELEC,Sample Station 98103-3,Seattle,WA,98103,public,E,,2,8.0,Tesla,47.67829,-122.34259,23
+ELEC,Sample Station 98115-1,Seattle,WA,98115,public,E,,2,,ChargePoint Network,47.69698,-122.27704,24
+ELEC,Sample Station 98115-2,Seattle,WA,98115,public,E,,2,,Non-Networked,47.68349,-122.2868,25
+ELEC,Sample Station 98109-1,Seattle,WA,98109,public,E,,2,,Non-Networked,47.63176,-122.35299,26
+ELEC,Sample Station 98109-2,Seattle,WA,98109,public,E,,6,,Non-Networked,47.62278,-122.35587,27
+ELEC,Sample Station 98109-3,Seattle,WA,98109,public,E,,2,,Non-Networked,47.62702,-122.35438,28
+ELEC,Sample Station 98109-4,Seattle,WA,98109,public,E,,2,4.0,Non-Networked,47.62585,-122.34855,29
+ELEC,Sample Station 98109-5,Seattle,WA,98109,public,E,,2,,Tesla,47.63838,-122.34015,30
+ELEC,Sample Station 98109-6,Seattle,WA,98109,public,E,,2,,ChargePoint Network,47.62292,-122.35356,31
+ELEC,Sample Station 98109-7,Seattle,WA,98109,public,E,,2,8.0,Tesla,47.62284,-122.34735,32
+ELEC,Sample Station 98109-8,Seattle,WA,98109,public,E,,6,8.0,Tesla,47.62151,-122.34411,33
+ELEC,Sample Station 98109-9,Seattle,WA,98109,public,E,,2,8.0,Non-Networked,47.635,-122.34611,34
+ELEC,Sample Station 98109-10,Seattle,WA,98109,public,E,,4,8.0,Tesla,47.62655,-122.35995,35
+ELEC,Sample Station 98012-1,Bothell,WA,98012,public,E,,2,,Tesla,47.84434,-122.19162,36
+ELEC,Sample Station 98208-1,Everett,WA,98208,public,E,,6,,Non-Networked,47.89142,-122.18966,37
+ELEC,Sample Station 98208-2,Everett,WA,98208,public,E,,2,,Tesla,47.88346,-122.18031,38
+ELEC,Sample Station 98501-1,Olympia,WA,98501,public,E,,6,,ChargePoint Network,46.97275,-122.87599,39
+ELEC,Sample Station 98501-2,Olympia,WA,98501,public,E,,6,8.0,ChargePoint Network,46.97633,-122.86569,40
+ELEC,Sample Station 98501-3,Olympia,WA,98501,public,E,,2,8.0,Tesla,46.98262,-122.87646,41
+ELEC,Sample Station 98661-1,Vancouver,WA,98661,public,E,,2,8.0,ChargePoint Network,45.64061,-122.62903,42
+ELEC,Sample Station 98661-2,Vancouver,WA,98661,public,E,,6,8.0,Non-Networked,45.64562,-122.6118,43
+ELEC,Sample Station 98661-3,Vancouver,WA,98661,public,E,,2,,ChargePoint Network,45.63775,-122.61799,44
+ELEC,Sample Station 98661-4,Vancouver,WA,98661,public,E,,4,8.0,Tesla,45.64959,-122.61168,45
+ELEC,Sample Station 98402-1,Tacoma,WA,98402,public,E,,4,,Non-Networked,47.24065,-122.43372,46
+ELEC,Sample Station 98402-2,Tacoma,WA,98402,public,E,,2,,Non-Networked,47.25294,-122.44222,47
+ELEC,Sample Station 98402-3,Tacoma,WA,98402,public,E,,4,,Tesla,47.24775,-122.43087,48
+ELEC,Sample Station 98402-4,Tacoma,WA,98402,public,E,,4,,ChargePoint Network,47.25487,-122.44594,49
+ELEC,Sample Station 98402-5,Tacoma,WA,98402,public,E,,6,,Non-Networked,47.25409,-122.43705,50
+ELEC,Sample Station 98402-6,Tacoma,WA,98402,public,E,,2,,Tesla,47.24898,-122.43033,51
+ELEC,Sample Station 98391-1,Bonney Lake,WA,98391,public,E,,2,4.0,ChargePoint Network,47.18497,-122.16193,52
+ELEC,Sample Station 99201-1,Spokane,WA,99201,public,E,,4,8.0,ChargePoint Network,47.6501,-117.43508,53
+ELEC,Sample Station 99201-2,Spokane,WA,99201,public,E,,2,8.0,Tesla,47.6668,-117.43731,54
+ELEC,Sample Station 99201-3,Spokane,WA,99201,public,E,,4,8.0,Tesla,47.65891,-117.4245,55
+ELEC,Sample Station 99201-4,Spokane,WA,99201,public,E,,6,,ChargePoint Network,47.66291,-117.43836,56
+ELEC,Sample Station 99201-5,Spokane,WA,99201,public,E,,4,,Non-Networked,47.65393,-117.42533,57
+ELEC,Sample Station 98841-1,Omak,WA,98841,public,E,,2,8.0,Tesla,48.40264,-119.53967,58
+ELEC,Sample Bad Row,Redmond,WA,98052,private,E,,50,50.0,Tesla,47.68,-122.12,9001
+ELEC,Sample Bad Row,Redmond,WA,98052,public,P,,50,50.0,Tesla,47.68,-122.12,9002
+ELEC,Sample Bad Row,Redmond,WA,98052,public,E,,2,,Tesla,0.0,0.0,9003
+LPG,Sample Bad Row,Redmond,WA,98052,public,E,,50,50.0,Tesla,47.68,-122.12,9004
