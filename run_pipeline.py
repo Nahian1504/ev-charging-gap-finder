@@ -1,6 +1,7 @@
 import argparse
 import sys
 from datetime import date
+
 from ev_gap import config
 from ev_gap.clean import build_zip_table, clean_evs, clean_stations, read_centroids
 from ev_gap.database import build_database, read_views

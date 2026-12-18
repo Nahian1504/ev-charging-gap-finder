@@ -1,7 +1,9 @@
 import re
 from pathlib import Path
+
 import numpy as np
 import pandas as pd
+
 from . import config
 
 # The API, the website export and data.wa.gov name the same column differently.

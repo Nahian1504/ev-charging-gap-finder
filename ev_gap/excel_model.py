@@ -1,6 +1,8 @@
 from pathlib import Path
+
 import pandas as pd
 import xlsxwriter
+
 from . import config
 from .revenue import add_revenue, scenario
 

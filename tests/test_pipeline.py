@@ -1,6 +1,7 @@
 import pandas as pd
 import pytest
 from openpyxl import load_workbook
+
 from ev_gap import config
 from ev_gap.database import build_database, read_views
 from ev_gap.download import download_all
