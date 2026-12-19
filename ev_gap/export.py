@@ -1,8 +1,11 @@
 from pathlib import Path
+
 import matplotlib
+
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 import pandas as pd
+
 from . import config
 from .revenue import add_revenue, scenario
 
