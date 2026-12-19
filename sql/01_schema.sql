@@ -10,36 +10,36 @@ DROP TABLE IF EXISTS zip_codes;
 DROP TABLE IF EXISTS params;
 
 CREATE TABLE zip_codes (
-    zip          TEXT PRIMARY KEY,
-    latitude     DOUBLE PRECISION,
-    longitude    DOUBLE PRECISION,
-    county       TEXT NOT NULL,
-    utility      TEXT NOT NULL,
-    nearby_evs   INTEGER NOT NULL,   -- EVs in ZIPs centered within 5 miles
+    zip TEXT PRIMARY KEY,
+    latitude DOUBLE PRECISION,
+    longitude  DOUBLE PRECISION,
+    county TEXT NOT NULL,
+    utility TEXT NOT NULL,
+    nearby_evs INTEGER NOT NULL,   -- EVs in ZIPs centered within 5 miles
     nearby_ports INTEGER NOT NULL    -- public ports within 5 miles
 );
 
 CREATE TABLE ev_registrations (
     vehicle_id TEXT PRIMARY KEY,
-    zip        TEXT NOT NULL REFERENCES zip_codes (zip),
-    county     TEXT,
+    zip TEXT NOT NULL REFERENCES zip_codes (zip),
+    county TEXT,
     model_year INTEGER,
-    make       TEXT,
-    model      TEXT,
+    make  TEXT,
+    model  TEXT,
     powertrain TEXT NOT NULL CHECK (powertrain IN ('BEV', 'PHEV')),
-    utility    TEXT
+    utility TEXT
 );
 
 CREATE TABLE charging_stations (
-    station_id   TEXT PRIMARY KEY,
+    station_id TEXT PRIMARY KEY,
     station_name TEXT,
-    network      TEXT,
-    city         TEXT,
-    zip          TEXT NOT NULL REFERENCES zip_codes (zip),
-    latitude     DOUBLE PRECISION,
-    longitude    DOUBLE PRECISION,
-    l2_ports     INTEGER NOT NULL,
-    dcfc_ports   INTEGER NOT NULL
+    network TEXT,
+    city TEXT,
+    zip  TEXT NOT NULL REFERENCES zip_codes (zip),
+    latitude  DOUBLE PRECISION,
+    longitude  DOUBLE PRECISION,
+    l2_ports INTEGER NOT NULL,
+    dcfc_ports  INTEGER NOT NULL
 );
 
 CREATE TABLE params (

@@ -2,9 +2,7 @@ import io
 import os
 import zipfile
 from pathlib import Path
-
 import requests
-
 from . import config
 
 TIMEOUT = 300

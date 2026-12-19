@@ -1,10 +1,7 @@
 import sqlite3
 from pathlib import Path
-
 import pandas as pd
-
 from . import config
-
 
 def build_database(
     path: Path, evs: pd.DataFrame, stations: pd.DataFrame, zips: pd.DataFrame, params: dict
